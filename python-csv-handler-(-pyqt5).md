@@ -14,7 +14,6 @@ object.exec()）。而这个object类型，需要注意，可以是QDialog，也
 ### result dialog GUI
 ### process data GUI
 
-
-
+# csv file reading, parsing
 
 
