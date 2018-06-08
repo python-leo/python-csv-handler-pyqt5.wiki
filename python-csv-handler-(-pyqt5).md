@@ -1,5 +1,8 @@
 Welcome to the python-csv-handler-pyqt5 wiki!
 
+    说实话，GitHub的wiki功能真的很不好用。排版功能差，导入的代码换行，缩进格式无法保留。
+也不知道撤销操作如何完成。让人头疼，还是换用其他技术博客网站了。
+
     这个工具软件，是通过python实现，用来读取，解析特定内容格式的csv文件。将读取的行，列写入csv文件。
 为了方便阅读，会在写入的csv文件里面额外添加小标题。
 
@@ -23,8 +26,8 @@ python csv reader在读取csv文件时，读取的每一行都是一个List。�
 
 （1）如果使用到全局的string list，记得在填充元素之前，进行清空操作。
 
-`    result_str = []
-`
+（2）可以根据文件里面的特定信息（如第一行内容）判断文件内容格式是否正常。
+在使用特定的行，列内容进行判断的时候，需要确保该行，列是存在的，因为读入
+的文件，也可能是错误的。记得添加错误处理(error handling）。示例如下：
 
-`def clear_csv_data_buf(self):
-        self.result_str.clear()`
+
