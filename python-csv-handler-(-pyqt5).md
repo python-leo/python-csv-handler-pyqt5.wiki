@@ -10,10 +10,11 @@ object.exec()）。而这个object类型，需要注意，可以是QDialog，也
 
     文章分为三个部分：
 
+### csv file reading, parsing
 ### result dialog GUI
 ### process data GUI
 
-# csv file reading, parsing
+
 
 
 
