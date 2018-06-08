@@ -9,7 +9,7 @@ object.exec()）。而这个object类型，需要注意，可以是QDialog，也
 正确的使用方法前，很多人跟我之前一样，盲目，错误地参考了网上的示例代码，使用了self.show()。
 
 
-# camera_csv_processor
-# result dialog
-# process data GUI
+### camera_csv_processor
+### result dialog GUI
+### process data GUI
 
