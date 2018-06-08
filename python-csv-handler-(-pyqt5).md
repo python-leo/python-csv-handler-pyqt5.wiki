@@ -8,5 +8,8 @@ Welcome to the python-csv-handler-pyqt5 wiki!
 object.exec()）。而这个object类型，需要注意，可以是QDialog，也可以是QMainWindow。在没有弄清楚
 正确的使用方法前，很多人跟我之前一样，盲目，错误地参考了网上的示例代码，使用了self.show()。
 
-下面将按照
+
+# camera_csv_processor
+# result dialog
+# process data GUI
 
