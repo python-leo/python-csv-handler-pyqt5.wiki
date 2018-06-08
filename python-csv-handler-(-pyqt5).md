@@ -8,12 +8,23 @@ Welcome to the python-csv-handler-pyqt5 wiki!
 object.exec()）。而这个object类型，需要注意，可以是QDialog，也可以是QMainWindow。在没有弄清楚
 正确的使用方法前，很多人跟我之前一样，盲目，错误地参考了网上的示例代码，使用了self.show()。
 
-    ：
+    文章分为三个部分：
 
-### csv file reading, parsing
+### csv file reading and parsing
 ### result dialog GUI
 ### process data GUI
 
-# csv file reading, parsing
+# csv file reading and parsing
+python csv reader在读取csv文件时，读取的每一行都是一个List。而这个List中的每一个元素都被视作string。
+我们不能通过读取文本文件的行结束符"\r\n"（Windows系统）或者"\n"（Linux系统）来确定一行读取完毕。
+但我们可以通过len(ListA)确定一行读取的列数。
 
-aqweasd
+下面简要列举一下代码中要注意的点：
+
+（1）如果使用到全局的string list，记得在填充元素之前，进行清空操作。
+
+`    result_str = []
+`
+
+`def clear_csv_data_buf(self):
+        self.result_str.clear()`
